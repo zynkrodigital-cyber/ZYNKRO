@@ -1,0 +1,3 @@
+Optional: create a folder named "brand-icons" here and add official SVG files from each brand's press kit
+(whatsapp.svg, instagram.svg, facebook.svg, youtube.svg, linkedin.svg, google.svg). They replace the
+library icons after a restart. Follow each brand's usage guidelines.
